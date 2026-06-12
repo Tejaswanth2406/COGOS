@@ -1,3 +1,4 @@
+<img width="1905" height="825" alt="image" src="https://github.com/user-attachments/assets/7e770831-d831-44f4-ab56-954e50913fd3" />
 # CogOS — Cognitive Operating System
 
 A production-grade Python implementation of the layered cognitive architecture described in the theoretical framework above.
